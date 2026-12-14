@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="r032" viewBox="0 0 740 540" font-family="Helvetica Neue, Arial, sans-serif">
+<defs>
+  <linearGradient id="pearl" x1=".06" x2=".92" y1=".2" y2=".8">
+    <stop stop-color="#95b2d4"/><stop offset=".3" stop-color="#fcfdff"/><stop offset=".55" stop-color="#cfdef4"/><stop offset=".82" stop-color="#f5faff"/><stop offset="1" stop-color="#b0c5dc"/>
+  </linearGradient>
+  <radialGradient id="halo"><stop stop-color="#b5e3ff" stop-opacity=".72"/><stop offset="1" stop-color="#4d9eef" stop-opacity="0"/></radialGradient>
+</defs>
+<g fill="none" stroke="url(#pearl)" stroke-linecap="round">
+  <path d="M110 136Q361 163 683 116" opacity=".6" stroke-width="1.6"/>
+  <path d="M130 130Q431 171 683 116" opacity=".32"/>
+</g>
+<ellipse cx="565" cy="131" rx="74" ry="38" fill="url(#halo)" opacity=".7"/>
+<path d="M565 93Q568 129 597 131Q567 134 565 169Q562 134 533 131Q562 129 565 93Z" fill="#f6fcff"/>
+<g font-family="Times New Roman,Georgia,serif" text-anchor="end">
+  <text data-role="lead" x="694" y="287" fill="#fcfbf6" font-size="150" letter-spacing="-7" data-width="668">Первое ТО</text>
+  <text data-role="accent" x="692" y="411" fill="url(#pearl)" font-size="125" font-style="italic" letter-spacing="-5" data-width="625">за наш счёт</text>
+</g>
+<path d="M179 485C346 417 699 420 691 447C687 461 566 464 510 449C577 456 682 453 683 447C661 436 392 438 179 485Z" fill="url(#pearl)"/>
+</svg>

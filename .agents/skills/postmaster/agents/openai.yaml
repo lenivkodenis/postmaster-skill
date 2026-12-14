@@ -1,0 +1,4 @@
+interface:
+  display_name: "Постмастер"
+  short_description: "Арт-директор 3.2. Замысел, надписи, примерка, проверка"
+  default_prompt: "Используй $postmaster для подготовки публикации."

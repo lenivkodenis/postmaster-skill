@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="r026" viewBox="0 0 740 540" font-family="Helvetica Neue, Arial, sans-serif">
+<defs>
+  <linearGradient id="redStock" x1="0" x2=".95" y1="0" y2=".95">
+    <stop stop-color="#ff5556"/><stop offset=".19" stop-color="#ee2334"/><stop offset=".64" stop-color="#bc0525"/><stop offset="1" stop-color="#730314"/>
+  </linearGradient>
+  <linearGradient id="goldFoil" x2=".95" y2=".1">
+    <stop stop-color="#b77b42"/><stop offset=".2" stop-color="#fff5c6"/><stop offset=".39" stop-color="#efbf75"/><stop offset=".72" stop-color="#fff2c6"/><stop offset="1" stop-color="#c88a53"/>
+  </linearGradient>
+  <linearGradient id="eye" x1=".35" x2=".65" y2="1">
+    <stop stop-color="#72482f"/><stop offset=".25" stop-color="#fff0ba"/><stop offset=".5" stop-color="#c2864a"/><stop offset=".78" stop-color="#ffedb2"/><stop offset="1" stop-color="#84472a"/>
+  </linearGradient>
+  <pattern id="tagFibre" patternUnits="userSpaceOnUse" width="5" height="5"><path d="M0 4L4 0 M4 5L5 4" stroke="#fff" opacity=".055" stroke-width=".7"/></pattern>
+  <path id="tagShape" d="M104 184L174 104H617L687 184V449Q687 463 673 463H118Q104 463 104 449Z"/>
+  <path id="foilStar" d="M0-22Q2-2 16 0Q2 2 0 22Q-2 2-16 0Q-2-2 0-22"/>
+</defs>
+<path d="M417 -10 Q394 67 414 149" fill="none" stroke="url(#eye)" stroke-width="6"/>
+<g transform="rotate(7 396 310)">
+  <use href="#tagShape" y="7" fill="#670317"/>
+  <use href="#tagShape" fill="url(#redStock)" stroke="#f87373" stroke-width="1.5"/>
+  <use href="#tagShape" fill="url(#tagFibre)"/>
+  <path d="M118 189L180 118H611L673 189V441Q673 449 665 449H126Q118 449 118 441Z" fill="none" stroke="url(#goldFoil)" stroke-width="2.3"/>
+  <circle cx="396" cy="153" r="26" fill="#82001c"/>
+  <circle cx="396" cy="151" r="23" fill="url(#eye)" stroke="#f8d798" stroke-width="1.5"/>
+  <circle cx="396" cy="151" r="13.5" fill="#0c0709" stroke="#ad7448" stroke-width="3"/>
+  <path d="M391 151C375 111 377 32 375 -40" stroke="#683719" stroke-width="9" fill="none"/>
+  <path d="M391 151C375 111 377 32 375 -40" stroke="#f9d497" stroke-width="6" fill="none"/>
+  <path d="M391 151C375 111 377 32 375 -40" stroke="#b17b3a" stroke-width="6" stroke-dasharray="2 4" fill="none"/>
+  <g fill="url(#goldFoil)">
+    <path d="M191 155H342V157H191Z M450 155H601V157H450Z"/>
+    <use href="#foilStar" x="191" y="368"/><use href="#foilStar" x="601" y="368"/>
+  </g>
+  <g text-anchor="middle">
+    <text data-role="lead" x="396" y="296" font-size="95" font-weight="900" font-family="Avenir Next Condensed,Arial Narrow,Arial,sans-serif" letter-spacing="-3" fill="#fff6e4" data-width="516">ПЕРВОЕ ТО</text>
+    <text data-role="accent" x="395" y="393" font-family="Georgia,serif" font-style="italic" font-size="80" letter-spacing="-3" fill="url(#goldFoil)" data-width="369">в подарок</text>
+  </g>
+</g>
+</svg>

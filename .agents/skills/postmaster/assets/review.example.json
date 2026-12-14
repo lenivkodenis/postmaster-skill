@@ -1,0 +1,68 @@
+{
+  "synthetic": true,
+  "channel": "site",
+  "scope": "новости сервиса",
+  "excluded": false,
+  "brief_confirmed": true,
+  "asset": "not_needed",
+  "facts": [
+    {
+      "claim": "После смены вывески приёмка остаётся у прежнего входа; прежние записи действуют.",
+      "scope": "Учебный сервис, декабрь 2026",
+      "source": "Учебный акт С-1, руководитель приёмки",
+      "checked_on": "2026-12-12",
+      "status": "verified"
+    }
+  ],
+  "stop_factors": [],
+  "policy": {
+    "source": "Учебный регламент Р-1, редактор сайта",
+    "checked_on": "2026-12-12",
+    "checked_for_campaign": true,
+    "status": "VERIFIED",
+    "access_confirmed": true,
+    "ai": "allowed"
+  },
+  "deliverable": "material",
+  "poster_contacts": [],
+  "visual": {
+    "required": false,
+    "viewed": false,
+    "file": null
+  },
+  "output": "demo/site-B.md",
+  "scores": {
+    "strategy": {
+      "score": 5,
+      "reason": "Ответ на вопрос постоянного клиента сразу после смены вывески."
+    },
+    "originality": {
+      "score": 4,
+      "reason": "Короткое объяснение отличается от трёх учебных анонсов. Выборка мала."
+    },
+    "visual": {
+      "score": null,
+      "reason": "Текстовый ответ в справочном разделе, визуал не требуется."
+    },
+    "language": {
+      "score": 5,
+      "reason": "Понятные указания, написание названий сверено с учебной карточкой."
+    },
+    "accuracy": {
+      "score": 5,
+      "reason": "Маршрут и запись подтверждены учебным актом С-1."
+    },
+    "brand": {
+      "score": 4,
+      "reason": "Тон спокойный, названия отражают учебный профиль."
+    },
+    "platform": {
+      "score": 5,
+      "reason": "Внутренняя редакция сайта подтвердила текстовый формат и переход к записи."
+    },
+    "technical": {
+      "score": 4,
+      "reason": "Текстовый файл открыт, шаги можно прочитать без иллюстрации."
+    }
+  }
+}

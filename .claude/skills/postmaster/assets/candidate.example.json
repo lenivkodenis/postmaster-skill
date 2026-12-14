@@ -1,0 +1,15 @@
+{
+  "id": "sample-2",
+  "synthetic": true,
+  "date": "2026-12-01",
+  "brand": "Учебный дилер",
+  "channel": "vk",
+  "format": "карточка",
+  "hook": "Декабрь — время супервыгод",
+  "topic": "выгода месяца",
+  "visual_signature": "авто в снегу, наклонная плашка",
+  "cta": "запросить расчёт",
+  "asset_refs": [],
+  "approval": "draft",
+  "actual_metrics": null
+}

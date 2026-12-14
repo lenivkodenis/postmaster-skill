@@ -1,0 +1,186 @@
+{
+  "version": "1.0.0",
+  "max_age_days": 30,
+  "channels": [
+    {
+      "id": "logbook",
+      "platform": "Авто.ру",
+      "scope": "страница дилера / статья Бортжурнала",
+      "status": "VERIFIED",
+      "url": "https://auto.ru/support/autoru-legal/ru/logbook.html",
+      "checked_on": "2026-12-12",
+      "rule": "Человек пишет сам. Без призывов купить, контактов, ссылок для увода, продажи экземпляра и нейросетевой статьи. JPG 4:3 с автообрезкой, до 40, ширина от 900 px, до 20 МБ каждый. Видео с устройства до 5 ГБ.",
+      "ai": "human_only",
+      "account_access": "unknown",
+      "additional_sources": [
+        "https://yandex.ru/support/autoru/ru/logbook"
+      ]
+    },
+    {
+      "id": "autoru-listing",
+      "platform": "Авто.ру",
+      "scope": "кабинет дилера / объявление",
+      "status": "VERIFIED",
+      "url": "https://auto.ru/support/autoru-legal/ru/rules.html",
+      "checked_on": "2026-12-12",
+      "rule": "Указать достижимую итоговую цену реального авто. Сумма, доступная только при кредите, страховании или трейд-ин, не может быть основной ценой.",
+      "ai": "needs_check",
+      "account_access": "unknown"
+    },
+    {
+      "id": "maps",
+      "platform": "Яндекс Бизнес / Карты",
+      "scope": "карточка компании / Новости",
+      "status": "VERIFIED",
+      "url": "https://yandex.ru/support/business-priority/ru/manage/publications",
+      "checked_on": "2026-12-12",
+      "rule": "До 3000 знаков с пробелами, максимум 4 JPG/PNG, от 320×160 до 5000×5000 px, рекомендовано 400×160. Без контактов на фото, ложных утверждений и чрезмерного капслока или эмодзи. Модерация. Позиция в поиске не меняется от публикации.",
+      "ai": "needs_check",
+      "account_access": "unknown",
+      "paid_advertising_separate_source": "https://yandex.ru/support/business-priority/ru/moderation/moderation"
+    },
+    {
+      "id": "tg",
+      "platform": "Telegram",
+      "scope": "канал / пост",
+      "status": "NEEDS_VERIFICATION",
+      "url": null,
+      "checked_on": null,
+      "rule": "Проверить официальную справку и доступность формата у дилера до включения в план.",
+      "ai": "needs_check",
+      "account_access": "unknown"
+    },
+    {
+      "id": "max",
+      "platform": "MAX",
+      "scope": "канал / пост",
+      "status": "NEEDS_VERIFICATION",
+      "url": null,
+      "checked_on": null,
+      "rule": "Проверить официальную справку и доступность формата у дилера до включения в план.",
+      "ai": "needs_check",
+      "account_access": "unknown"
+    },
+    {
+      "id": "vk",
+      "platform": "VK",
+      "scope": "сообщество / пост",
+      "status": "NEEDS_VERIFICATION",
+      "url": null,
+      "checked_on": null,
+      "rule": "Проверить официальную справку и доступность формата у дилера до включения в план.",
+      "ai": "needs_check",
+      "account_access": "unknown"
+    },
+    {
+      "id": "clips",
+      "platform": "VK Клипы",
+      "scope": "сообщество / вертикальное видео",
+      "status": "NEEDS_VERIFICATION",
+      "url": null,
+      "checked_on": null,
+      "rule": "Проверить официальную справку и доступность формата у дилера до включения в план.",
+      "ai": "needs_check",
+      "account_access": "unknown"
+    },
+    {
+      "id": "avito-shop",
+      "platform": "Авито",
+      "scope": "магазин / профиль",
+      "status": "NEEDS_VERIFICATION",
+      "url": null,
+      "checked_on": null,
+      "rule": "Проверить официальную справку и доступность формата у дилера до включения в план.",
+      "ai": "needs_check",
+      "account_access": "unknown"
+    },
+    {
+      "id": "avito-listing",
+      "platform": "Авито",
+      "scope": "объявление",
+      "status": "NEEDS_VERIFICATION",
+      "url": null,
+      "checked_on": null,
+      "rule": "Проверить официальную справку и доступность формата у дилера до включения в план.",
+      "ai": "needs_check",
+      "account_access": "unknown"
+    },
+    {
+      "id": "drom-profile",
+      "platform": "Дром",
+      "scope": "профиль / редакционный формат",
+      "status": "NEEDS_VERIFICATION",
+      "url": null,
+      "checked_on": null,
+      "rule": "Проверить официальную справку и доступность формата у дилера до включения в план.",
+      "ai": "needs_check",
+      "account_access": "unknown"
+    },
+    {
+      "id": "drom-listing",
+      "platform": "Дром",
+      "scope": "объявление",
+      "status": "NEEDS_VERIFICATION",
+      "url": null,
+      "checked_on": null,
+      "rule": "Проверить официальную справку и доступность формата у дилера до включения в план.",
+      "ai": "needs_check",
+      "account_access": "unknown"
+    },
+    {
+      "id": "2gis",
+      "platform": "2ГИС",
+      "scope": "карточка компании",
+      "status": "NEEDS_VERIFICATION",
+      "url": null,
+      "checked_on": null,
+      "rule": "Проверить официальную справку и доступность формата у дилера до включения в план.",
+      "ai": "needs_check",
+      "account_access": "unknown"
+    },
+    {
+      "id": "site",
+      "platform": "Сайт дилера",
+      "scope": "собственная редакция",
+      "status": "NEEDS_VERIFICATION",
+      "url": null,
+      "checked_on": null,
+      "rule": "Проверить официальную справку и доступность формата у дилера до включения в план.",
+      "ai": "needs_check",
+      "account_access": "unknown"
+    },
+    {
+      "id": "dzen",
+      "platform": "Дзен",
+      "scope": "канал",
+      "status": "NEEDS_VERIFICATION",
+      "url": null,
+      "checked_on": null,
+      "rule": "Проверить официальную справку и доступность формата у дилера до включения в план.",
+      "ai": "needs_check",
+      "account_access": "unknown"
+    },
+    {
+      "id": "rutube",
+      "platform": "Rutube",
+      "scope": "канал / видео",
+      "status": "NEEDS_VERIFICATION",
+      "url": null,
+      "checked_on": null,
+      "rule": "Проверить официальную справку и доступность формата у дилера до включения в план.",
+      "ai": "needs_check",
+      "account_access": "unknown"
+    },
+    {
+      "id": "crm",
+      "platform": "Email / CRM",
+      "scope": "база с разрешением на рассылку",
+      "status": "NEEDS_VERIFICATION",
+      "url": null,
+      "checked_on": null,
+      "rule": "Проверить официальную справку и доступность формата у дилера до включения в план.",
+      "ai": "needs_check",
+      "account_access": "unknown"
+    }
+  ]
+}

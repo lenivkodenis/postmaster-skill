@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="r070" viewBox="0 0 740 540" font-family="Helvetica Neue, Arial, sans-serif">
+<defs>
+  <linearGradient id="stock" x2=".8" y2=".94">
+    <stop stop-color="#fcfaf4"/><stop offset=".56" stop-color="#fffef8"/><stop offset=".95" stop-color="#dfddd3"/><stop offset="1" stop-color="#faf7f0"/>
+  </linearGradient>
+  <pattern id="fibres" width="3" height="3" patternUnits="userSpaceOnUse"><path d="M0 0H3" stroke="#644e23" stroke-opacity=".065"/></pattern>
+  <path id="paper" d="M67 213l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5l8 -5 8 5v108a15 15 0 0 0 0 30v121l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5l-8 5 -8 -5v-121a15 15 0 0 0 0 -30Z"/>
+</defs>
+<text data-role="lead" x="693" y="151" fill="#fff" font-weight="600" text-anchor="end" font-size="79" letter-spacing="-3.4" data-width="662">Это за наш счёт</text>
+<g transform="rotate(-4 380 336)">
+  <use href="#paper" fill="url(#stock)"/><use href="#paper" fill="url(#fibres)"/>
+  <path d="M93 336H666" stroke="#595848" stroke-width="2.6" stroke-dasharray="10 8"/>
+  <g fill="#14211f">
+    <text data-role="service" x="110" y="299" font-size="66" letter-spacing="-2" font-weight="700" data-width="469">Первое ТО</text>
+    <text data-role="label" x="111" y="419" font-family="Menlo, Courier New, monospace" font-size="45" font-weight="700" letter-spacing="1" data-width="292">К ОПЛАТЕ</text>
+    <text data-role="amount" x="635" y="448" font-size="128" text-anchor="end" font-weight="800" letter-spacing="-5" data-width="210">0 ₽</text>
+  </g>
+  <g transform="translate(615 273) rotate(-12)" stroke="#00705f" fill="none" stroke-linecap="round">
+    <circle r="41" stroke-width="4"/><circle r="34" stroke-width="1.8"/>
+    <path d="M-17 1L-4 14L21 -13" stroke-width="8" stroke-linejoin="round"/>
+  </g>
+</g>
+</svg>

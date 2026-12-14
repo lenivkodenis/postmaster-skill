@@ -1,0 +1,304 @@
+{
+  "journal": {
+    "name": "Журнальный разворот",
+    "description": "Для тёплой истории: модель открывает страницу, крупные цифры и условие образуют редакционную пару.",
+    "canvas": [
+      960,
+      1200
+    ],
+    "background": "#f7efdf",
+    "photo": [
+      40,
+      266,
+      920,
+      926
+    ],
+    "rules": [
+      [
+        40,
+        204,
+        920,
+        204,
+        "#864828"
+      ],
+      [
+        40,
+        1063,
+        920,
+        1063,
+        "#864828"
+      ]
+    ],
+    "blocks": [
+      {
+        "role": "model",
+        "x": 40,
+        "y": 32,
+        "width": 540,
+        "size": 55,
+        "font": "serifItalic",
+        "color": "#33261f",
+        "align": "left"
+      },
+      {
+        "role": "label",
+        "x": 41,
+        "y": 123,
+        "width": 135,
+        "size": 32,
+        "font": "sans",
+        "color": "#864828",
+        "align": "left"
+      },
+      {
+        "role": "amount",
+        "x": 181,
+        "y": 91,
+        "width": 730,
+        "size": 100,
+        "font": "serif",
+        "color": "#33261f",
+        "align": "left"
+      },
+      {
+        "role": "condition",
+        "x": 40,
+        "y": 215,
+        "width": 880,
+        "size": 32,
+        "font": "sans",
+        "color": "#33261f",
+        "align": "left"
+      },
+      {
+        "role": "cta",
+        "x": 40,
+        "y": 945,
+        "width": 880,
+        "size": 38,
+        "font": "serifItalic",
+        "color": "#33261f",
+        "align": "left"
+      },
+      {
+        "role": "phone",
+        "x": 38,
+        "y": 992,
+        "width": 880,
+        "size": 60,
+        "font": "serif",
+        "color": "#33261f",
+        "align": "left"
+      },
+      {
+        "role": "dates",
+        "x": 40,
+        "y": 1092,
+        "width": 880,
+        "size": 31,
+        "font": "sans",
+        "color": "#33261f",
+        "align": "left"
+      }
+    ]
+  },
+  "caption": {
+    "name": "Кинематографические титры",
+    "description": "Для сюжетного кадра: фотография открывает постер, модель и предложение читаются как титры после сцены.",
+    "canvas": [
+      960,
+      1200
+    ],
+    "background": "#152f2d",
+    "photo": [
+      0,
+      0,
+      960,
+      720
+    ],
+    "rules": [
+      [
+        44,
+        1050,
+        916,
+        1050,
+        "#78958a"
+      ]
+    ],
+    "blocks": [
+      {
+        "role": "model",
+        "x": 42,
+        "y": 742,
+        "width": 410,
+        "size": 38,
+        "font": "serifItalic",
+        "color": "#fff5e4",
+        "align": "left"
+      },
+      {
+        "role": "label",
+        "x": 42,
+        "y": 820,
+        "width": 200,
+        "size": 37,
+        "font": "sans",
+        "color": "#fff5e4",
+        "align": "left"
+      },
+      {
+        "role": "amount",
+        "x": 244,
+        "y": 784,
+        "width": 671,
+        "size": 110,
+        "font": "serif",
+        "color": "#fff5e4",
+        "align": "left"
+      },
+      {
+        "role": "condition",
+        "x": 246,
+        "y": 920,
+        "width": 660,
+        "size": 32,
+        "font": "sans",
+        "color": "#fff5e4",
+        "align": "left"
+      },
+      {
+        "role": "dates",
+        "x": 44,
+        "y": 996,
+        "width": 870,
+        "size": 30,
+        "font": "sans",
+        "color": "#dddfce",
+        "align": "left"
+      },
+      {
+        "role": "cta",
+        "x": 44,
+        "y": 1084,
+        "width": 390,
+        "size": 32,
+        "font": "serifItalic",
+        "color": "#fff5e4",
+        "align": "left"
+      },
+      {
+        "role": "phone",
+        "x": 445,
+        "y": 1080,
+        "width": 470,
+        "size": 46,
+        "font": "sans",
+        "color": "#fff5e4",
+        "align": "right"
+      }
+    ]
+  },
+  "index": {
+    "name": "Афиша с боковым полем",
+    "description": "Для акционного оффера: узкий набор, общая правая ось у цифр и телефона, цветной акцент на сумме.",
+    "canvas": [
+      960,
+      1200
+    ],
+    "background": "#f8f4ea",
+    "photo": [
+      108,
+      221,
+      960,
+      860
+    ],
+    "rules": [
+      [
+        83,
+        32,
+        83,
+        1168,
+        "#946345"
+      ],
+      [
+        108,
+        989,
+        919,
+        989,
+        "#946345"
+      ]
+    ],
+    "blocks": [
+      {
+        "role": "model",
+        "x": 108,
+        "y": 34,
+        "width": 790,
+        "size": 45,
+        "font": "narrowBold",
+        "color": "#33261f",
+        "align": "left"
+      },
+      {
+        "role": "label",
+        "x": 108,
+        "y": 124,
+        "width": 210,
+        "size": 37,
+        "font": "narrowBold",
+        "color": "#864828",
+        "align": "left"
+      },
+      {
+        "role": "amount",
+        "x": 319,
+        "y": 89,
+        "width": 600,
+        "size": 101,
+        "font": "narrowBold",
+        "color": "#864828",
+        "align": "right"
+      },
+      {
+        "role": "condition",
+        "x": 108,
+        "y": 874,
+        "width": 805,
+        "size": 43,
+        "font": "narrowBold",
+        "color": "#33261f",
+        "align": "left"
+      },
+      {
+        "role": "dates",
+        "x": 109,
+        "y": 935,
+        "width": 805,
+        "size": 31,
+        "font": "sans",
+        "color": "#33261f",
+        "align": "left"
+      },
+      {
+        "role": "cta",
+        "x": 109,
+        "y": 1015,
+        "width": 806,
+        "size": 36,
+        "font": "sans",
+        "color": "#33261f",
+        "align": "left"
+      },
+      {
+        "role": "phone",
+        "x": 108,
+        "y": 1071,
+        "width": 810,
+        "size": 70,
+        "font": "narrowBold",
+        "color": "#33261f",
+        "align": "right"
+      }
+    ]
+  }
+}

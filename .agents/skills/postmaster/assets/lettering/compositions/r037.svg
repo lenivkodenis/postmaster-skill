@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="r037" viewBox="0 0 740 540" font-family="Helvetica Neue, Arial, sans-serif">
+<defs>
+  <linearGradient id="speedMetal" x1=".14" y1="0" x2=".3" y2="1">
+    <stop stop-color="#fff"/><stop offset=".45" stop-color="#edf6ff"/><stop offset="1" stop-color="#9cadca"/>
+  </linearGradient>
+  <linearGradient id="hi" x2=".7" y2="1"><stop stop-color="#effe78"/><stop offset="1" stop-color="#bbff27"/></linearGradient>
+</defs>
+<g transform="translate(0 14) rotate(-8 390 286)">
+  <g transform="skewX(-11)" font-family="Avenir Next Condensed, Arial Narrow, Arial, sans-serif" font-weight="900" fill="url(#speedMetal)">
+    <text data-role="lead" x="730" y="270" font-size="192" text-anchor="end" letter-spacing="-7" data-width="621">ПЕРВОЕ</text>
+    <text data-role="accent" x="140" y="435" font-size="190" letter-spacing="-6" data-width="192">ТО</text>
+  </g>
+  <g transform="translate(328 301) skewX(-12)">
+    <path d="M-3 0H384V131H-3Z" fill="url(#hi)"/>
+    <path d="M-25 0H-14V131H-25Z M-41 0H-35V131H-41Z" fill="#d4fd51"/>
+    <text data-role="gift" x="188" y="89" fill="#0c1221" font-family="Avenir Next Condensed, Arial Narrow, Arial, sans-serif" font-size="70" text-anchor="middle" font-weight="900" letter-spacing="-2" data-width="355">В ПОДАРОК</text>
+  </g>
+  <path d="M103 111H676L679 106H319Z" fill="#fff" opacity=".75"/>
+</g>
+</svg>

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "A",
+    "idea": "Сервисная книжка",
+    "brand": "Учебный салон",
+    "period": "Учебная неделя 1",
+    "offer": "Первое ТО",
+    "audience": "Посетители салона",
+    "channel": "vk",
+    "objective": "Обращения",
+    "placement": "organic",
+    "window_hours": 48,
+    "reach": 3000,
+    "inquiries": 12,
+    "reactions": 100,
+    "views": 5100
+  },
+  {
+    "id": "B",
+    "idea": "Ключ в гардеробе",
+    "brand": "Учебный салон",
+    "period": "Учебная неделя 2",
+    "offer": "Первое ТО",
+    "audience": "Посетители салона",
+    "channel": "vk",
+    "objective": "Обращения",
+    "placement": "organic",
+    "window_hours": 48,
+    "reach": 2000,
+    "inquiries": 10,
+    "reactions": 33,
+    "views": 3200
+  },
+  {
+    "id": "C",
+    "idea": "Вид из бокса",
+    "brand": "Учебный салон",
+    "period": "Учебная неделя 3",
+    "offer": "Первое ТО",
+    "audience": "Посетители салона",
+    "channel": "vk",
+    "objective": "Обращения",
+    "placement": "organic",
+    "window_hours": 48,
+    "reach": null,
+    "inquiries": null,
+    "reactions": 27,
+    "views": 1100
+  }
+]
