@@ -53,7 +53,7 @@ async function call(m){
   switch(m.method){
     case 'initialize':
       response.result={protocolVersion:['2025-03-26','2025-06-18','2025-11-25'].includes(p.protocolVersion)?p.protocolVersion:'2025-06-18',
-        capabilities:{tools:{listChanged:false}},serverInfo:{name:'postmaster-lab',version:'3.4.0'},
+        capabilities:{tools:{listChanged:false}},serverInfo:{name:'postmaster-lab',version:'3.4.1'},
         instructions:'По просьбе создать автомобильную рекламу сначала вызови postmaster_start. Задавай по одному вопросу. Используй postmaster_references для аналогий и postmaster_guide для конкретных правил. Не читай частные файлы.'};break;
     case 'ping':response.result={};break;
     case 'tools/list':response.result={tools:tools.map(([name,description,inputSchema,,readOnlyHint=true])=>({name,description,inputSchema,annotations:{readOnlyHint,openWorldHint:false,...readOnlyHint?{}:{destructiveHint:false}}}))};break;
